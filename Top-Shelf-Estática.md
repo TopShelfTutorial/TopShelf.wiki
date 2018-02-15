@@ -16,3 +16,7 @@ Caso tenha arrastado as imagens com os tamanhos corretos você não receberá ne
 |-------------------|-------------------------------------|-------------------------------------|
 | Top Shelf Image | 1920x720 px | 3840x1440 px |
 | Top Shelf Image Wide | 2320×720 px | 4640×1440 px |
+
+## Resultado final
+
+[![image.png](https://s13.postimg.org/5qalflevr/image.png)](https://postimg.org/image/begw6hj83/)
