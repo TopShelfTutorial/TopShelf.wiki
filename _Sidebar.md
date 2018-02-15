@@ -7,7 +7,7 @@
 
 * [Essential Questions](https://github.com/TopShelfTutorial/TopShelf/wiki/Essential-Questions)
 
-* [Challenge](https://github.com/TopShelfTutorial/TopShelf/wiki/Challenge)
+* **Challenge:** Desmistificar & documentar a Top Shelf
 
 * [Guiding Questions]()
 
