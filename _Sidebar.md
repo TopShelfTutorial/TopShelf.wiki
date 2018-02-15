@@ -5,7 +5,7 @@
 
 * [Essential Questions]()
 
-* [Challenge] 
+* [Challenge]()
 
 * [Guiding Questions]()
 
