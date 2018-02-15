@@ -13,6 +13,6 @@ Este projeto foi elaborado por desenvolvedores da Apple Developer Academic (ADA)
 | Eduardo Vital     |                   |
 | Gabriel Reynoso     |              |
 | Higor Chaves |         |
-| Matheus Felizola     |               |
+| Matheus Felizola     |[@felizolinha](https://github.com/Felizolinha)|
 | Miguel Pimentel    |[@miguelpimentel](gitHub.com/miguelpimentel)|
 | Victor Kreniski   |[@VictorKreniski](github.com/krevi27)|
