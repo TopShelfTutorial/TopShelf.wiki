@@ -34,4 +34,4 @@ Para fazer uso da Top Shelf Seccionada deverá adicionada como Target do seu pro
   section.topShelfItems = [item]
 
 4. Pronto, agora teste!
-5. Para mais detalhes, veja o código fonte onde cada etapa também é definida.
+5. Para mais detalhes, veja o código fonte.
