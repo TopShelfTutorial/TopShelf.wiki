@@ -7,9 +7,9 @@ Para fazer uso da Top Shelf Seccionada deverá adicionada como Target do seu pro
 1. Adicionar a extensão TV Service Extension como Target do Projeto
 2. Garantir que a variável topShelfStyle do protocolo TVTopShelfProvider está retornando a opção secioned. Caso não esteja habilitado isso, altere para:
 '''
-var topShelfStyle: TVTopShelfContentStyle {
-  return .sectioned
-}
+   var topShelfStyle: TVTopShelfContentStyle {
+     return .sectioned
+   }
 '''
 3. 
 
