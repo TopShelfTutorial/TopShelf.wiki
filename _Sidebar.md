@@ -15,6 +15,8 @@
 
 * [Guiding Resources](https://github.com/TopShelfTutorial/TopShelf/wiki/Guiding-Resources)
 
+* [Síntese de Pesquisa](https://github.com/TopShelfTutorial/TopShelf/wiki/S%C3%ADntese-de-Pesquisa)
+
 ----
 **Top Shelf Estática**
 
