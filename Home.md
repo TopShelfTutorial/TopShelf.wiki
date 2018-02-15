@@ -15,4 +15,4 @@ Este projeto foi elaborado por desenvolvedores da Apple Developer Academic (ADA)
 | Higor Chaves |         |
 | Matheus Felizola     |               |
 | Miguel Pimentel    |[@miguelpimentel](gitHub.com/miguelpimentel)|
-| Victor Kreniski   |   |
+| Victor Kreniski   |[@VictorKreniski](github.com/krevi27)|
