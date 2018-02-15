@@ -12,3 +12,7 @@ Caso tenha arrastado as imagens com os tamanhos corretos você não receberá ne
 
 ### Dimensões das imagens estáticas
 
+|              | @1x | @2x |
+|-------------------|-------------------------------------|-------------------------------------|
+| Top Shelf Image | asdf | asdf |
+| Top Shelf Image Wide | asdf | asdf |
