@@ -7,7 +7,7 @@
 
 * [Essential Questions](https://github.com/TopShelfTutorial/TopShelf/wiki/Essential-Questions)
 
-* [Challenge]()
+* [Challenge](https://github.com/TopShelfTutorial/TopShelf/wiki/Challenge)
 
 * [Guiding Questions]()
 
