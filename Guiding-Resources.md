@@ -1,4 +1,4 @@
-## Guiding Resources
+# # **Guiding Resources**
 
 1. Apple Human Interface Guidelines (https://developer.apple.com/tvos/human-interface-guidelines/overview/top-shelf/)
 2. tvOS Top Shelf Tutorial: Static and Interactive (https://www.raywenderlich.com/145257/tvos-top-shelf-tutorial-static-interactive)
