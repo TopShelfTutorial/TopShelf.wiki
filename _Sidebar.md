@@ -18,7 +18,7 @@
 ----
 **Top Shelf Estática**
 
-* [Tutorial]()
+* [Tutorial](https://github.com/TopShelfTutorial/TopShelf/wiki/Top-Shelf-Est%C3%A1tica)
 
 ----
 **Top Shelf Interativa**
