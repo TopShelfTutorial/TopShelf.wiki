@@ -10,7 +10,7 @@ Este projeto foi elaborado por desenvolvedores da Apple Developer Academic (ADA)
 | Nome              | GitHub                                               |
 |-------------------|------------------------------------------------------|
 | Daniel Lima     |         |
-| Eduardo Vital     |                   |
+| Eduardo Vital     |[@vital-edu](https://github.com/vital-edu)|
 | Gabriel Reynoso     |[@Angrear](https://github.com/Angrear)|
 | Higor Chaves |[@higorcp18](https://github.com/higorcp18)|
 | Matheus Felizola     |[@felizolinha](https://github.com/Felizolinha)|
