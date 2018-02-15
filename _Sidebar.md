@@ -13,7 +13,7 @@
 
 * [Guiding Activities](https://github.com/TopShelfTutorial/TopShelf/wiki/Guiding-Activities)
 
-* [Guiding Resources]()
+* [Guiding Resources](https://github.com/TopShelfTutorial/TopShelf/wiki/Guiding-Resources)
 
 ----
 **Top Shelf Estática**
