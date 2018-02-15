@@ -9,7 +9,7 @@
 
 * **Challenge:** Desmistificar & documentar a Top Shelf
 
-* [Guiding Questions]()
+* [Guiding Questions](https://github.com/TopShelfTutorial/TopShelf/wiki/Guiding-Questions)
 
 * [Guiding Activities](https://github.com/TopShelfTutorial/TopShelf/wiki/Guiding-Activities)
 
