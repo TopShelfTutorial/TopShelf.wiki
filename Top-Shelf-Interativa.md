@@ -13,7 +13,7 @@ Para fazer uso da Top Shelf Seccionada deverá adicionada como Target do seu pro
 ```
 3. Configurar e criar os items.
 
-3.1 Configurar os item
+* Configurar os item
 ```swift
   // Cria um identificar para uma secção
   let sectionIdentifier = TVContentIdentifier(identifier: "id", container: nil)!
@@ -24,12 +24,12 @@ Para fazer uso da Top Shelf Seccionada deverá adicionada como Target do seu pro
   // Define o título da secção
   section.title = "Section Title"
 ```
-3.2 Criar os  items:
+* Criar os  items:
 
   let item = TVContentItem(contentIdentifier:
     sectionIdentifier)!
 
-3.3 Adiciona os itens em uma seção existente
+* Adiciona os itens em uma seção existente
 
   section.topShelfItems = [item]
 
