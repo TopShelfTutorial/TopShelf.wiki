@@ -6,16 +6,16 @@ Para adicionar as imagens estáticas em seu aplicativo, abra sua pasta Assets.xc
 
 [![assets_Location.png](https://s13.postimg.org/yngiuoz87/assets_Location.png)](https://postimg.org/image/awh5ckz0z/)
 
-Caso tenha arrastado as imagens com os tamanhos corretos você não receberá nenhum alerta e as imagens aparecerão corretamente nos respectivos compartimentos da pasta Assets.xcassets.
-
-[![assets_Added.png](https://s13.postimg.org/dru8jpq93/assets_Added.png)](https://postimg.org/image/orffvbgo3/)
-
 ### Dimensões das imagens estáticas
 
 |              | @1x | @2x |
 |-------------------|-------------------------------------|-------------------------------------|
 | Top Shelf Image | 1920x720 px | 3840x1440 px |
 | Top Shelf Image Wide | 2320×720 px | 4640×1440 px |
+
+Caso tenha arrastado as imagens com os tamanhos corretos você não receberá nenhum alerta e as imagens aparecerão corretamente nos respectivos compartimentos da pasta Assets.xcassets.
+
+[![assets_Added.png](https://s13.postimg.org/dru8jpq93/assets_Added.png)](https://postimg.org/image/orffvbgo3/)
 
 ## Resultado final
 
