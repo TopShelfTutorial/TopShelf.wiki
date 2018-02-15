@@ -1,5 +1,5 @@
 
-## Research Synthesis 
+## Síntese de Pesquisa
 
 O que nós aprendemos. (Um acordo entre o grupo)
 
