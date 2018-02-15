@@ -14,6 +14,6 @@ Este projeto foi elaborado por desenvolvedores da Apple Developer Academic (ADA)
 | Gabriel Reynoso     |              |
 | Higor Chaves |         |
 | Matheus Felizola     |               |
-| Miguel Pimentel    |                                                    |
+| Miguel Pimentel    |[@miguelpimentel](gitHub.com/miguelpimentel)|
 | Victor Kreniski   |   |
-| Miguel Pimentel   | [@miguelpimentel](gitHub.com/miguelpimentel)|
+| Miguel Pimentel   | |
