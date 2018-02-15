@@ -9,7 +9,7 @@ Este projeto foi elaborado por desenvolvedores da Apple Developer Academy (ADA) 
 
 | Nome              | GitHub                                               |
 |-------------------|------------------------------------------------------|
-| Daniel Lima     |         |
+| Daniel Lima     |[@DanielLimaDF](https://daniellimadf.github.io/)|
 | Eduardo Vital     |[@vital-edu](https://github.com/vital-edu)|
 | Gabriel Reynoso     |[@Angrear](https://github.com/Angrear)|
 | Higor Chaves |[@higorcp18](https://github.com/higorcp18)|
