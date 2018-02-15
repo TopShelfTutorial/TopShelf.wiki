@@ -11,7 +11,7 @@
 
 * [Guiding Questions]()
 
-* [Guiding Activities]()
+* [Guiding Activities](https://github.com/TopShelfTutorial/TopShelf/wiki/Guiding-Activities)
 
 * [Guiding Resources]()
 
