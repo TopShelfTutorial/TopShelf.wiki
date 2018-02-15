@@ -1,4 +1,4 @@
-## Top Shelf Seccionada(Sectioned)
+## Top Shelf Seccionada (Sectioned)
 
 Passo a Passo:
 
