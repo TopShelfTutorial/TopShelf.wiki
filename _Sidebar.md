@@ -5,7 +5,7 @@
 
 * **Big Idea:** Top Shelf
 
-* [Essential Questions]()
+* [Essential Questions](https://github.com/TopShelfTutorial/TopShelf/wiki/Essential-Questions)
 
 * [Challenge]()
 
