@@ -2,3 +2,13 @@ A Top Shelf Estática consiste da implementação mínima necessária para se su
 
 ## Adicionando imagem estática
 
+Para adicionar as imagens estáticas em seu aplicativo abra sua pasta Assets.xcassets e arraste as imagens @1x e @2x para os compartimentos _"Top Shelf Image"_ e _"Top Shelf Image Wide"_.
+
+[![assets_Location.png](https://s13.postimg.org/yngiuoz87/assets_Location.png)](https://postimg.org/image/awh5ckz0z/)
+
+Caso tenha arrastado as imagens com os tamanhos corretos você não receberá nenhum alerta e as imagens aparecerão corretamente nos respectivos compartimentos da pasta Assets.xcassets.
+
+[![assets_Added.png](https://s13.postimg.org/dru8jpq93/assets_Added.png)](https://postimg.org/image/orffvbgo3/)
+
+### Dimensões das imagens estáticas
+
