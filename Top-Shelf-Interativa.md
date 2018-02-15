@@ -24,7 +24,7 @@ Para fazer uso da Top Shelf Seccionada deverá adicionada como Target do seu pro
   // Define o título da secção
   section.title = "Section Title"
 ```
-* Criar os  items:
+* Criar os  items
 
   let item = TVContentItem(contentIdentifier:
     sectionIdentifier)!
