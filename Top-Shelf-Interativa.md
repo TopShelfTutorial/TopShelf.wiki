@@ -4,14 +4,14 @@ Passo a Passo:
 
 Para fazer uso da Top Shelf Seccionada deverá adicionada como Target do seu projeto a extensão TV Services Extension  que irá disponibilizar uma arquivo chamado Service Provider, o qual, será utilizado para configurar sua Top Shelf Interativa.
 
-1. Adicionar a extensão TV Service Extension como Target do Projeto
-2. Garantir que a variável topShelfStyle do protocolo TVTopShelfProvider está retornando a opção secioned. Caso não esteja habilitado isso, altere para:
+1. **Adicionar a extensão TV Service Extension como Target do Projeto**
+2. **Garantir que a variável topShelfStyle do protocolo TVTopShelfProvider está retornando a opção secioned. Caso não esteja habilitado isso, altere para:**
 ```swift
    var topShelfStyle: TVTopShelfContentStyle {
      return .sectioned
    }
 ```
-3. Configurar e criar os items.
+3. **Configurar e criar os items.**
 
 * Configurar os item
 ```swift
@@ -33,5 +33,5 @@ Para fazer uso da Top Shelf Seccionada deverá adicionada como Target do seu pro
 
   section.topShelfItems = [item]
 
-4. Pronto, agora teste!
-5. Para mais detalhes, veja o código fonte.
+4. **Pronto, agora teste!**
+5. **Para mais detalhes, veja o código fonte.**
