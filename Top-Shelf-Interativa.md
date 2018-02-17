@@ -31,13 +31,17 @@ Para fazer uso da Top Shelf Seccionada deverá adicionada como Target do seu pro
   section.title = "Section Title"
 ```
 * Criar os  items
+```swift
+  // Cria um identificador para o item (este identificador tem que ser único para cada item)
+  let itemIdentifier = TVContentIdentifier(identifier: "Item Identifier", container: nil)!
 
-  let item = TVContentItem(contentIdentifier:
-    sectionIdentifier)!
+  // Cria um item a partir de um identificador previamente definido
+  let item = TVContentItem(contentIdentifier: sectionIdentifier)!
+```
 
 * Adiciona os itens em uma seção existente
-
+```swift
   section.topShelfItems = [item]
-
+```
 4. **Pronto, agora teste!**
 5. **Para mais detalhes, veja o código fonte.**
