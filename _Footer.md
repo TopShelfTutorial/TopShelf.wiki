@@ -1,1 +1,1 @@
-# _Apple Developer Academy | UCB_
+# _Developer Academy | UCB_
