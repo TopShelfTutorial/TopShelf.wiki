@@ -11,7 +11,7 @@ Este projeto foi elaborado por desenvolvedores da Developer Academy | UCB com o 
 |-------------------|------------------------------------------------------|
 | Daniel Lima     |[@DanielLimaDF](https://daniellimadf.github.io/)|
 | Eduardo Vital     |[@vital-edu](https://github.com/vital-edu)|
-| Gabriel Reynoso     |[@Angrear](https://github.com/Angrear)|
+| Gabriel Reynoso     |[@reybriel](https://github.com/reybriel)|
 | Higor Chaves |[@higorcp18](https://github.com/higorcp18)|
 | Matheus Felizola     |[@felizolinha](https://github.com/Felizolinha)|
 | Miguel Pimentel    |[@miguelpimentel](https://github.com/miguelpimentel)|
